@@ -173,10 +173,10 @@
  },
  {
   "id": "borsch-ja-varenyk",
-  "name": "Borsch & Varenyk",
-  "address": "Endla 56, 10613 Tallinn",
-  "lat": 59.4278699,
-  "lng": 24.718032,
+  "name": "Borsch & Varenyk Toompea",
+  "address": "Falgi tee 3-1, 10133 Tallinn",
+  "lat": 59.434722,
+  "lng": 24.733626,
   "price": 2,
   "types": [
    "restaurant",
@@ -189,11 +189,11 @@
   ],
   "reel": "https://www.instagram.com/reel/DHbAWclq5H_/",
   "photos": [],
-  "website": "",
+  "website": "https://www.borschvarenyk.ee/",
   "phone": "+372 5757 1015",
   "added": "2026-08-23",
   "visited": "2025-03",
-  "closed": "temporary"
+  "closed": false
  },
  {
   "id": "bruto-bakehouse",
@@ -1181,7 +1181,7 @@
   "phone": "+372 5656 9974",
   "added": "2026-08-23",
   "visited": "2025-05",
-  "closed": true
+  "closed": false
  },
  {
   "id": "magussoolane",
@@ -1504,6 +1504,30 @@
   "website": "",
   "phone": "+372 5445 0510",
   "added": "2026-08-24",
+  "closed": false
+ },
+ {
+  "id": "pohjala-tap-room",
+  "name": "Põhjala Brewery & Tap Room",
+  "address": "Peetri 5, 10415 Tallinn",
+  "lat": 59.45027,
+  "lng": 24.727208,
+  "price": 2,
+  "types": [
+   "pub",
+   "casual"
+  ],
+  "mustOrder": [
+   "Sunday brunch"
+  ],
+  "reel": "https://www.instagram.com/p/CqGUu35oPB9/",
+  "photos": [
+   "01.webp"
+  ],
+  "website": "https://pohjalabeer.com/taproom",
+  "phone": "+372 5666 2800",
+  "added": "2026-12-02",
+  "visited": "2023-03",
   "closed": false
  },
  {
@@ -1895,10 +1919,13 @@
   ],
   "mustOrder": [
    "Beef tartare",
-   "Onion pie"
+   "Onion pie",
+   "Donuts with jam and smetana"
   ],
   "reel": "https://www.instagram.com/reel/DScUsF-k8ve/",
-  "photos": [],
+  "photos": [
+   "01.webp"
+  ],
   "website": "",
   "phone": "+372 5353 3576",
   "added": "2026-08-23",
